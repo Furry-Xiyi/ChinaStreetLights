@@ -4,10 +4,10 @@
 
 ## 下载与导入
 
-在 [Releases](../../releases/tag/v2026.1219.0) 下载 `ChinaStreetLights-2026.1219.0.mcaddon` 后，用 Minecraft 基岩版打开，导入资源包和行为包。请以存档内的说明书为准。发布附件是基岩版 Add-on，不包含场景地图、测试世界或整合包。
+在 [Releases](../../releases/tag/v2026.1219.0-horizontal-and-maintenance-hatch) 下载 `ChinaStreetLights-2026.1219.0-Horizontal-and-Maintenance-Hatch.mcaddon` 后，用 Minecraft 基岩版打开，导入资源包和行为包。请以存档内的说明书为准。发布附件是基岩版 Add-on，不包含场景地图、测试世界或整合包。
 
 - 版本：`2026.1219.0`
-- SHA-256：`990ccf21ffff654e86b2c788cf95d3b210dc9d8cb910d2ecbc136d6e03c1839a`
+- SHA-256：`60513683c2f35f5d75a290ea3cee805ba7bf2929293300a0e7a5075e3fc05553`
 
 ## 许可
 
