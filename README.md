@@ -4,18 +4,20 @@
 
 ## 下载与导入
 
-在 [Releases](../../releases/tag/v2026.1223.6) 下载 `ChinaStreetLights-2026.1223.6-VVPointLights.mcaddon` 后，用 Minecraft 基岩版打开，导入资源包和行为包。请以存档内的说明书为准。发布附件是基岩版 Add-on，不包含场景地图、测试世界或整合包。
+在 [Releases](../../releases/tag/v2026.1224.1) 下载 `ChinaStreetLights-2026.1224.1-VVPointLights.mcaddon` 后，用 Minecraft 基岩版打开，导入资源包和行为包。请以存档内的说明书为准。发布附件是基岩版 Add-on，不包含场景地图、测试世界或整合包。
 
-- 版本：`2026.1223.6`
-- SHA-256：`c633d7c0906d1bf260298845bdf2534bcfbc39be9e0a688edd6e9dd3757cc748`
+- 版本：`2026.1224.1`
+- SHA-256：`37ee3a53c7c2ea846edef3f6c384e17ed2adca6fdc5041f927a2226e41930bb8`
 
 ## 许可
 
 原创模组内容采用 GNU General Public License v3.0（GPL-3.0-only），详见 [LICENSE](LICENSE)。
 第三方素材仍遵循各自原许可，不因本仓库的许可而变更。
 
-## Latest verified package / 最新验证包
+## Latest package / 最新发布包
 
-[Release v2026.1223.6](../../releases/tag/v2026.1223.6)
+[Release v2026.1224.1](../../releases/tag/v2026.1224.1)
 
-- `ChinaStreetLights-2026.1223.6-VVPointLights.mcaddon` — SHA-256 `c633d7c0906d1bf260298845bdf2534bcfbc39be9e0a688edd6e9dd3757cc748`
+- `ChinaStreetLights-2026.1224.1-VVPointLights.mcaddon` — SHA-256 `37ee3a53c7c2ea846edef3f6c384e17ed2adca6fdc5041f927a2226e41930bb8`
+
+Current pack source: bp / rp.

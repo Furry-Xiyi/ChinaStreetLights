@@ -1,0 +1,65 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:local_light_settings": {
+    "xylight:apron_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:bell_head": {
+      "light_color": "#FDF0B5",
+      "light_type": "point_light"
+    },
+    "xylight:blade_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:canopy_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:cobra_head": {
+      "light_color": "#FCC053",
+      "light_type": "point_light"
+    },
+    "xylight:crossing_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:flood_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:gallery_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:globe_head": {
+      "light_color": "#FDF0B5",
+      "light_type": "point_light"
+    },
+    "xylight:lantern_head": {
+      "light_color": "#FDF0B5",
+      "light_type": "point_light"
+    },
+    "xylight:median_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:solar_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:tunnel_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:twin_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    },
+    "xylight:wallpack_head": {
+      "light_color": "#F7F7DF",
+      "light_type": "point_light"
+    }
+  }
+}

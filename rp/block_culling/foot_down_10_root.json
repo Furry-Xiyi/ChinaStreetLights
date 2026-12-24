@@ -1,0 +1,1 @@
+{"format_version":"1.21.80","minecraft:block_culling_rules":{"description":{"identifier":"xylight:foot_down_10_root"},"rules":[{"direction":"down","geometry_part":{"bone":"root","cube":10,"face":"down"}}]}}
